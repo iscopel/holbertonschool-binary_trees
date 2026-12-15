@@ -9,3 +9,4 @@ binary_tree_print.c
 *-pre
 *-in
 *-post
+*-height
